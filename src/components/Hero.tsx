@@ -97,19 +97,17 @@ export function Hero() {
               className="glass-panel overflow-hidden p-3"
             >
               <div className="relative aspect-square overflow-hidden rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="flex h-40 w-40 items-center justify-center rounded-full bg-gradient-to-br from-sky-400 to-blue-600 text-5xl font-bold text-white shadow-2xl shadow-sky-500/30">
-                    JMR
-                  </div>
-                </div>
+                <img
+                  src="/profile.png"
+                  alt={personalInfo.fullName}
+                  className="h-full w-full object-cover object-top"
+                />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 to-transparent p-6 pt-16">
                   <p className="font-display text-lg font-semibold text-white">{personalInfo.fullName}</p>
                   <p className="text-sm text-slate-300">{personalInfo.title}</p>
                 </div>
               </div>
             </motion.div>
-            <div className="absolute -top-4 -right-4 h-24 w-24 rounded-full border border-sky-500/30" />
-            <div className="absolute -bottom-4 -left-4 h-16 w-16 rounded-full border border-blue-500/20" />
           </div>
         </motion.div>
       </div>
