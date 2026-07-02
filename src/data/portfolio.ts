@@ -62,6 +62,11 @@ export const skillCategories = [
       { name: 'CSS', level: 85 },
       { name: 'JavaScript', level: 80 },
       { name: 'Bootstrap', level: 80 },
+      { name: 'React', level: 75 },
+      { name: 'TypeScript', level: 70 },
+      { name: 'Vite', level: 70 },
+      { name: 'Tailwind CSS', level: 75 },
+      { name: 'Framer Motion', level: 65 },
     ],
   },
   {
@@ -69,23 +74,6 @@ export const skillCategories = [
     skills: [
       { name: 'SQL Server', level: 85 },
       { name: 'T-SQL', level: 85 },
-      { name: 'ER Modeling', level: 80 },
-    ],
-  },
-  {
-    title: 'Data & BI',
-    skills: [
-      { name: 'Data Cleaning', level: 85 },
-      { name: 'Data Transformation', level: 85 },
-      { name: 'Microsoft Power BI', level: 88 },
-    ],
-  },
-  {
-    title: 'Tools',
-    skills: [
-      { name: 'SSMS', level: 85 },
-      { name: 'VS Code', level: 90 },
-      { name: 'MS Excel', level: 85 },
     ],
   },
   {
