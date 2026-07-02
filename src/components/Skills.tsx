@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import { skillCategories } from '../data/portfolio';
 import { FadeIn, SectionWrapper } from './SectionWrapper';
 
@@ -17,10 +18,31 @@ const iconMap: Record<string, string> = {
   'T-SQL': 'devicon-microsoftsqlserver-plain colored',
 };
 
+const containerVariants = {
+  hidden: {},
+  show: {
+    transition: { staggerChildren: 0.07 },
+  },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, scale: 0.5, y: 16 },
+  show: {
+    opacity: 1,
+    scale: 1,
+    y: 0,
+    transition: { type: 'spring' as const, stiffness: 280, damping: 18 },
+  },
+};
+
 function SkillIcon({ name }: { name: string }) {
   const iconClass = iconMap[name];
   return (
-    <div className="flex flex-col items-center gap-2 rounded-xl bg-stone-50/80 p-3 shadow-sm dark:bg-slate-800/60">
+    <motion.div
+      variants={itemVariants}
+      whileHover={{ scale: 1.12, y: -4 }}
+      className="flex flex-col items-center gap-2 rounded-xl bg-stone-50/80 p-3 shadow-sm transition-shadow hover:shadow-md dark:bg-slate-800/60"
+    >
       {iconClass ? (
         <i className={`${iconClass} text-4xl`} />
       ) : (
@@ -31,7 +53,7 @@ function SkillIcon({ name }: { name: string }) {
       <span className="text-center text-xs font-medium leading-tight text-slate-700 dark:text-slate-300">
         {name}
       </span>
-    </div>
+    </motion.div>
   );
 }
 
@@ -55,11 +77,17 @@ export function Skills() {
             <h3 className="font-display mb-5 text-lg font-semibold text-slate-900 dark:text-slate-50">
               {category.title}
             </h3>
-            <div className="grid grid-cols-3 gap-3">
+            <motion.div
+              className="grid grid-cols-3 gap-3"
+              variants={containerVariants}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.3 }}
+            >
               {category.skills.map((skill) => (
                 <SkillIcon key={skill.name} name={skill.name} />
               ))}
-            </div>
+            </motion.div>
           </FadeIn>
         ))}
       </div>
