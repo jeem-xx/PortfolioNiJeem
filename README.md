@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # John Mark S. Reyes — Portfolio
 
 A modern, responsive portfolio website built with React, TypeScript, Tailwind CSS, Framer Motion, and Lucide React.
@@ -41,3 +42,6 @@ Place your resume PDF at `public/JohnMarkReyes_Resume.pdf` for the download butt
 - Tailwind CSS v4
 - Framer Motion
 - Lucide React
+=======
+# PortfolioNiJeem
+>>>>>>> d74b6355504d2a9dc70ccbcf8229c22e2e4238cb
