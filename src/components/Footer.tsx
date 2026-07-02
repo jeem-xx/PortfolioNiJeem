@@ -12,7 +12,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-slate-200/70 bg-white/50 py-10 dark:border-slate-800/70 dark:bg-slate-950/50">
+    <footer className="border-t border-stone-200/80 bg-stone-100/80 py-10 dark:border-slate-800/70 dark:bg-slate-950/50">
       <div className="section-container flex flex-col items-center justify-between gap-6 sm:flex-row">
         <div className="text-center sm:text-left">
           <p className="font-display text-lg font-semibold text-slate-900 dark:text-slate-50">
@@ -34,7 +34,7 @@ export function Footer() {
               aria-label={label}
               whileHover={{ y: -4, scale: 1.08 }}
               whileTap={{ scale: 0.95 }}
-              className="focus-ring inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 transition-colors hover:border-sky-400 hover:text-sky-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-sky-500 dark:hover:text-sky-400"
+              className="focus-ring inline-flex h-11 w-11 items-center justify-center rounded-full border border-stone-200 bg-stone-50 text-slate-700 transition-colors hover:border-sky-400 hover:text-sky-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-sky-500 dark:hover:text-sky-400"
             >
               <Icon size={18} />
             </motion.a>

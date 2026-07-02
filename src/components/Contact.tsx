@@ -123,7 +123,7 @@ export function Contact() {
                 type="text"
                 value={form.name}
                 onChange={(event) => setForm((prev) => ({ ...prev, name: event.target.value }))}
-                className="focus-ring w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm text-slate-800 transition-colors dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100"
+                className="focus-ring w-full rounded-xl border border-stone-200 bg-stone-50/80 px-4 py-3 text-sm text-slate-800 transition-colors dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100"
                 placeholder="Your name"
               />
               {errors.name && <p className="mt-2 text-sm text-red-500">{errors.name}</p>}
@@ -139,7 +139,7 @@ export function Contact() {
                 type="email"
                 value={form.email}
                 onChange={(event) => setForm((prev) => ({ ...prev, email: event.target.value }))}
-                className="focus-ring w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm text-slate-800 transition-colors dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100"
+                className="focus-ring w-full rounded-xl border border-stone-200 bg-stone-50/80 px-4 py-3 text-sm text-slate-800 transition-colors dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100"
                 placeholder="you@example.com"
               />
               {errors.email && <p className="mt-2 text-sm text-red-500">{errors.email}</p>}
@@ -155,7 +155,7 @@ export function Contact() {
                 rows={5}
                 value={form.message}
                 onChange={(event) => setForm((prev) => ({ ...prev, message: event.target.value }))}
-                className="focus-ring w-full resize-none rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm text-slate-800 transition-colors dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100"
+                className="focus-ring w-full resize-none rounded-xl border border-stone-200 bg-stone-50/80 px-4 py-3 text-sm text-slate-800 transition-colors dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100"
                 placeholder="Tell me about your project or opportunity..."
               />
               {errors.message && <p className="mt-2 text-sm text-red-500">{errors.message}</p>}

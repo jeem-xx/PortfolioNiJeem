@@ -20,7 +20,7 @@ const iconMap: Record<string, string> = {
 function SkillIcon({ name }: { name: string }) {
   const iconClass = iconMap[name];
   return (
-    <div className="flex flex-col items-center gap-2 rounded-xl bg-white/60 p-3 shadow-sm dark:bg-slate-800/60">
+    <div className="flex flex-col items-center gap-2 rounded-xl bg-stone-50/80 p-3 shadow-sm dark:bg-slate-800/60">
       {iconClass ? (
         <i className={`${iconClass} text-4xl`} />
       ) : (
@@ -37,7 +37,7 @@ function SkillIcon({ name }: { name: string }) {
 
 export function Skills() {
   return (
-    <SectionWrapper id="skills" className="bg-slate-100/60 dark:bg-slate-900/40">
+    <SectionWrapper id="skills" className="bg-stone-200/50 dark:bg-slate-900/40">
       <FadeIn>
         <p className="mb-3 text-sm font-semibold tracking-[0.2em] text-sky-600 uppercase dark:text-sky-400">
           Skills
