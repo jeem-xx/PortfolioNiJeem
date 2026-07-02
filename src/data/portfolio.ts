@@ -1,8 +1,8 @@
 export const personalInfo = {
   fullName: 'John Mark S. Reyes',
-  title: 'IT & Data Analytics Professional',
+  title: 'Software Developer',
   shortIntro:
-    'BS Information Technology graduate passionate about SQL, database management, and building data-driven solutions with Power BI.',
+    'A passionate IT graduate ready to bring fresh skills, creativity, and dedication to a professional team.',
   email: 'johnmarkreyes369@gmail.com',
   phone: '0921-594-7015',
   location: 'Brgy. Quezon, Lipa City, Batangas',
@@ -13,7 +13,7 @@ export const personalInfo = {
 
 export const aboutMe = {
   summary:
-    'Bachelor of Science in Information Technology graduate with hands-on internship experience in SQL, database management, data analytics, and Microsoft Power BI. Skilled in developing databases, transforming and validating data, and creating interactive dashboards that support data-driven decision-making.',
+    'I am a Bachelor of Science in Information Technology graduate who enjoys learning new technologies and solving real-world problems through data and technology. My interests include data analytics, database management, and software development, and I am always looking for opportunities to improve my skills and contribute to meaningful projects.',
   goal:
     'Seeking an entry-level IT position where I can apply my technical and analytical skills while contributing to organizational success and continuously developing my professional expertise.',
   education: [

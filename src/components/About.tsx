@@ -9,7 +9,7 @@ export function About() {
         <p className="mb-3 text-sm font-semibold tracking-[0.2em] text-sky-600 uppercase dark:text-sky-400">
           About Me
         </p>
-        <h2 className="section-title">Building data-driven solutions with purpose</h2>
+        <h2 className="section-title">Learning, building, and growing in technology.</h2>
         <p className="section-subtitle">{aboutMe.summary}</p>
       </FadeIn>
 

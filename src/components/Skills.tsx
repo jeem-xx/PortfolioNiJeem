@@ -1,24 +1,11 @@
-import { motion } from 'framer-motion';
 import { skillCategories } from '../data/portfolio';
 import { FadeIn, SectionWrapper } from './SectionWrapper';
 
-function SkillBar({ name, level, delay }: { name: string; level: number; delay: number }) {
+function SkillTag({ name }: { name: string }) {
   return (
-    <div>
-      <div className="mb-2 flex items-center justify-between text-sm">
-        <span className="font-medium text-slate-700 dark:text-slate-300">{name}</span>
-        <span className="text-slate-500 dark:text-slate-400">{level}%</span>
-      </div>
-      <div className="h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-        <motion.div
-          initial={{ width: 0 }}
-          whileInView={{ width: `${level}%` }}
-          viewport={{ once: true }}
-          transition={{ duration: 1, delay, ease: [0.22, 1, 0.36, 1] }}
-          className="h-full rounded-full bg-gradient-to-r from-sky-500 to-blue-600"
-        />
-      </div>
-    </div>
+    <span className="inline-block rounded-full bg-sky-500/10 px-3 py-1 text-sm font-medium text-sky-700 dark:text-sky-300">
+      {name}
+    </span>
   );
 }
 
@@ -42,14 +29,9 @@ export function Skills() {
             <h3 className="font-display mb-5 text-lg font-semibold text-slate-900 dark:text-slate-50">
               {category.title}
             </h3>
-            <div className="space-y-4">
-              {category.skills.map((skill, skillIndex) => (
-                <SkillBar
-                  key={skill.name}
-                  name={skill.name}
-                  level={skill.level}
-                  delay={categoryIndex * 0.05 + skillIndex * 0.08}
-                />
+            <div className="flex flex-wrap gap-2">
+              {category.skills.map((skill) => (
+                <SkillTag key={skill.name} name={skill.name} />
               ))}
             </div>
           </FadeIn>
