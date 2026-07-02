@@ -12,7 +12,7 @@ html {
 }
 
 body {
-  @apply bg-slate-50 text-slate-800 antialiased transition-colors duration-300;
+  @apply bg-stone-100 text-slate-800 antialiased transition-colors duration-300;
   font-family: var(--font-sans);
 }
 
@@ -33,7 +33,7 @@ body {
 }
 
 .glass-panel {
-  @apply rounded-2xl border border-slate-200/70 bg-white/70 shadow-sm backdrop-blur-md transition-colors duration-300;
+  @apply rounded-2xl border border-stone-200/80 bg-stone-50/70 shadow-sm backdrop-blur-md transition-colors duration-300;
 }
 
 .dark .glass-panel {

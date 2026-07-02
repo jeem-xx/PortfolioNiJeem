@@ -5,7 +5,7 @@ import { FadeIn, SectionWrapper } from './SectionWrapper';
 
 export function Certifications() {
   return (
-    <SectionWrapper id="certifications" className="bg-slate-100/60 dark:bg-slate-900/40">
+    <SectionWrapper id="certifications" className="bg-stone-200/50 dark:bg-slate-900/40">
       <FadeIn>
         <p className="mb-3 text-sm font-semibold tracking-[0.2em] text-sky-600 uppercase dark:text-sky-400">
           Certifications

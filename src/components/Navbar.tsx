@@ -31,7 +31,7 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'border-b border-slate-200/70 bg-white/80 shadow-sm backdrop-blur-xl dark:border-slate-800/70 dark:bg-slate-950/80'
+          ? 'border-b border-stone-200/80 bg-stone-50/85 shadow-sm backdrop-blur-xl dark:border-slate-800/70 dark:bg-slate-950/80'
           : 'bg-transparent'
       }`}
     >
@@ -77,7 +77,7 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
           <ThemeToggle theme={theme} onToggle={onToggleTheme} />
           <button
             type="button"
-            className="focus-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/80 bg-white/80 text-slate-700 md:hidden dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-200"
+            className="focus-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-stone-200/80 bg-stone-50/80 text-slate-700 md:hidden dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-200"
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label="Toggle menu"
@@ -93,7 +93,7 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="overflow-hidden border-b border-slate-200/70 bg-white/95 backdrop-blur-xl md:hidden dark:border-slate-800/70 dark:bg-slate-950/95"
+            className="overflow-hidden border-b border-stone-200/80 bg-stone-50/95 backdrop-blur-xl md:hidden dark:border-slate-800/70 dark:bg-slate-950/95"
           >
             <ul className="section-container flex flex-col gap-1 py-4">
               {navLinks.map((link) => (
@@ -103,8 +103,8 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
                     onClick={() => handleNavClick(link.id)}
                     className={`focus-ring w-full rounded-xl px-4 py-3 text-left text-sm font-medium transition-colors ${
                       activeSection === link.id
-                        ? 'bg-sky-50 text-sky-700 dark:bg-sky-500/10 dark:text-sky-300'
-                        : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-900'
+                        ? 'bg-sky-100/70 text-sky-700 dark:bg-sky-500/10 dark:text-sky-300'
+                        : 'text-slate-700 hover:bg-stone-200/70 dark:text-slate-300 dark:hover:bg-slate-900'
                     }`}
                   >
                     {link.label}
