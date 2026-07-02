@@ -1,11 +1,37 @@
 import { skillCategories } from '../data/portfolio';
 import { FadeIn, SectionWrapper } from './SectionWrapper';
 
-function SkillTag({ name }: { name: string }) {
+const iconMap: Record<string, string> = {
+  'Java': 'devicon-java-plain colored',
+  'C#': 'devicon-csharp-plain colored',
+  'HTML': 'devicon-html5-plain colored',
+  'CSS': 'devicon-css3-plain colored',
+  'JavaScript': 'devicon-javascript-plain colored',
+  'Bootstrap': 'devicon-bootstrap-plain colored',
+  'React': 'devicon-react-original colored',
+  'TypeScript': 'devicon-typescript-plain colored',
+  'Vite': 'devicon-vitejs-plain colored',
+  'Tailwind CSS': 'devicon-tailwindcss-plain colored',
+  'Framer Motion': 'devicon-framermotion-original colored',
+  'SQL Server': 'devicon-microsoftsqlserver-plain colored',
+  'T-SQL': 'devicon-microsoftsqlserver-plain colored',
+};
+
+function SkillIcon({ name }: { name: string }) {
+  const iconClass = iconMap[name];
   return (
-    <span className="inline-block rounded-full bg-sky-500/10 px-3 py-1 text-sm font-medium text-sky-700 dark:text-sky-300">
-      {name}
-    </span>
+    <div className="flex flex-col items-center gap-2 rounded-xl bg-white/60 p-3 shadow-sm dark:bg-slate-800/60">
+      {iconClass ? (
+        <i className={`${iconClass} text-4xl`} />
+      ) : (
+        <span className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-500/10 text-xs font-bold text-sky-600 dark:text-sky-400">
+          {name.slice(0, 2).toUpperCase()}
+        </span>
+      )}
+      <span className="text-center text-xs font-medium leading-tight text-slate-700 dark:text-slate-300">
+        {name}
+      </span>
+    </div>
   );
 }
 
@@ -29,9 +55,9 @@ export function Skills() {
             <h3 className="font-display mb-5 text-lg font-semibold text-slate-900 dark:text-slate-50">
               {category.title}
             </h3>
-            <div className="flex flex-wrap gap-2">
+            <div className="grid grid-cols-3 gap-3">
               {category.skills.map((skill) => (
-                <SkillTag key={skill.name} name={skill.name} />
+                <SkillIcon key={skill.name} name={skill.name} />
               ))}
             </div>
           </FadeIn>

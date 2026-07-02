@@ -31,7 +31,7 @@ export function Hero() {
 
           <h1 className="font-display text-4xl leading-tight font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl dark:text-slate-50">
             Hi, I&apos;m{' '}
-            <span className="gradient-text">{personalInfo.fullName.split(' ').slice(0, 2).join(' ')}</span>
+            <span className="gradient-text">{personalInfo.fullName.split(' ').slice(0, 2).map(n => n[0]).join('')}</span>
           </h1>
 
           <p className="mt-4 font-display text-xl font-medium text-slate-700 sm:text-2xl dark:text-slate-300">
@@ -112,20 +112,6 @@ export function Hero() {
         </motion.div>
       </div>
 
-      <motion.button
-        type="button"
-        onClick={() => scrollToSection('about')}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1 }}
-        className="focus-ring absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-slate-500 sm:flex dark:text-slate-400"
-        aria-label="Scroll to about section"
-      >
-        <span className="text-xs tracking-widest uppercase">Scroll</span>
-        <motion.span animate={{ y: [0, 6, 0] }} transition={{ duration: 1.5, repeat: Infinity }}>
-          <ArrowDown size={18} />
-        </motion.span>
-      </motion.button>
     </section>
   );
 }
